@@ -7,6 +7,8 @@ import PerfilScreen from "./screens/PerfilScreen";
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
+
+
 export default function App() {
 
   return (
